@@ -1,8 +1,8 @@
 """Mercado Libre scraper API: requests example.
 
 Runs DataGuru's Mercado Libre APIs and prints the JSON they return:
-  - Mercado Libre Product Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Mercado Libre Product Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Mercado Libre Product Details: $0.0048 per successful request ($4.80 per 1,000)
+  - Mercado Libre Product Search: $0.01 per request ($10.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt

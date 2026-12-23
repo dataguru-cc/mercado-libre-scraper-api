@@ -2,14 +2,14 @@
 
 Scrape Mercado Libre with a JSON API. This repo has working Python examples for DataGuru's Mercado Libre scraper APIs: Mercado Libre Product Details and Mercado Libre Product Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0048 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Mercado Libre APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Mercado Libre Product Details](#mercado-libre-product-details) | Get product details from a Mercado Libre product URL, including price and discount, installments, ratings, seller reputation, stock, specifications, variations, images and description. | $0.0022 | [https://dataguru.cc/apis/mercadolibre-product-details/](https://dataguru.cc/apis/mercadolibre-product-details/) |
-| [Mercado Libre Product Search](#mercado-libre-product-search) | Search Mercado Libre by keyword in a Latin American country and get matching listings with titles, prices in local currency, discounts, installments, ratings, sellers, shipping and images. | $0.0012 | [https://dataguru.cc/apis/mercadolibre-product-search/](https://dataguru.cc/apis/mercadolibre-product-search/) |
+| [Mercado Libre Product Details](#mercado-libre-product-details) | Get product details from a Mercado Libre product URL, including price and discount, installments, ratings, seller reputation, stock, specifications, variations, images and description. | $0.0048 | [https://dataguru.cc/apis/mercadolibre-product-details/](https://dataguru.cc/apis/mercadolibre-product-details/) |
+| [Mercado Libre Product Search](#mercado-libre-product-search) | Search Mercado Libre by keyword in a Latin American country and get matching listings with titles, prices in local currency, discounts, installments, ratings, sellers, shipping and images. | $0.01 | [https://dataguru.cc/apis/mercadolibre-product-search/](https://dataguru.cc/apis/mercadolibre-product-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get product details from a Mercado Libre product URL, including price and discount, installments, ratings, seller reputation, stock, specifications, variations, images and description.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0048 per successful request ($4.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/mercadolibre-product-details/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-details/
@@ -220,14 +220,14 @@ Values are type placeholders from the API's published schema, not real data.
 Search Mercado Libre by keyword in a Latin American country and get matching listings with titles, prices in local currency, discounts, installments, ratings, sellers, shipping and images.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.01 per request ($10.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/mercadolibre-product-search/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-search/
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `limit` | integer | no | Maximum number of search results to return (up to 50). Default: `24`. |
+| `limit` | integer | no | Maximum number of search results to return (1-50). Default: `24`. |
 | `location` | string | no | Two-letter code of the Mercado Libre country site to search (default AR). One of AR, MX, BR, CO, CL, PE, UY, EC. Allowed: `AR`, `MX`, `BR`, `CO`, `CL`, `PE`, `UY`, `EC`. |
 | `query` | string | yes | Search keywords, e.g. "iphone" |
 
