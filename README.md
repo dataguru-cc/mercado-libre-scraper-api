@@ -45,7 +45,7 @@ Get product details from a Mercado Libre product URL, including price and discou
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/details`
 - Price: $0.0062 per successful request ($6.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/mercadolibre-product-details/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-details/
 
@@ -221,7 +221,7 @@ Search Mercado Libre by keyword in a Latin American country and get matching lis
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/mercadolibre/products/search`
 - Price: $0.0063 per successful request ($6.30 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/mercadolibre-product-search/
 - Documentation: https://dataguru.cc/documentation/mercadolibre-product-search/
 
